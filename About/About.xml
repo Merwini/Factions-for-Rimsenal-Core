@@ -19,6 +19,10 @@
 		</li>
 	</modDependencies>
 	<loadAfter>
-		<li>rimsenal.core</li>
+		<li>rimsenal.core</li>        
+		<li>Rimsenal.Askbarn</li>
+        <li>Rimsenal.Zohar</li>
+        <li>Rimsenal.Harana</li>
+        <li>Rimsenal.Dioktri</li>
 	</loadAfter>
 </ModMetaData>

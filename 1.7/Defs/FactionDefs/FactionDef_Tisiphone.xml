@@ -55,6 +55,7 @@
 				<Genie MayRequire="Ludeon.RimWorld.Biotech">0.015</Genie>
 				<Impid MayRequire="Ludeon.RimWorld.Biotech">0.075</Impid>
 				<Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.015</Neanderthal>
+				<Dioktri MayRequire="Rimsenal.Dioktri">0.125</Dioktri>
 			</xenotypeChances>
 		</xenotypeSet>
 		<maxPawnCostPerTotalPointsCurve>

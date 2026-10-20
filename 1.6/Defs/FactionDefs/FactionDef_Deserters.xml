@@ -45,11 +45,15 @@
 				<Hussar MayRequire="Ludeon.RimWorld.Biotech">0.025</Hussar>
 				<Dirtmole MayRequire="Ludeon.RimWorld.Biotech">0.025</Dirtmole>
 				<Genie MayRequire="Ludeon.RimWorld.Biotech">0.025</Genie>
-				<Waster MayRequire="Ludeon.RimWorld.Biotech">0.05</Waster>
-				<Pigskin MayRequire="Ludeon.RimWorld.Biotech">0.05</Pigskin>
+				<Waster MayRequire="Ludeon.RimWorld.Biotech">0.025</Waster>
+				<Pigskin MayRequire="Ludeon.RimWorld.Biotech">0.025</Pigskin>
 				<Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.025</Neanderthal>
 				<Impid MayRequire="Ludeon.RimWorld.Biotech">0.025</Impid>
 				<Yttakin MayRequire="Ludeon.RimWorld.Biotech">0.025</Yttakin>
+				<Askbarn MayRequire="Rimsenal.Askbarn">0.05</Askbarn>
+				<Harana MayRequire="rimsenal.harana">0.05</Harana>
+				<Zohar MayRequire="Rimsenal.Zohar">0.05</Zohar>
+				<Dioktri MayRequire="Rimsenal.Dioktri">0.075</Dioktri>
 			</xenotypeChances>
 		</xenotypeSet>
 		<maxPawnCostPerTotalPointsCurve>
