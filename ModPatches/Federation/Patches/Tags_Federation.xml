@@ -1,7 +1,7 @@
 <Patch>
 
     <Operation Class="PatchOperationAdd">
-        <xpath>Defs/ThingDef[@Name="BaseADOriginalGun"]</xpath>
+        <xpath>Defs/ThingDef[@Name="BaseADGun"]</xpath>
         <value>
             <tradeTags>
                 <li>Fed_Weapon</li>
