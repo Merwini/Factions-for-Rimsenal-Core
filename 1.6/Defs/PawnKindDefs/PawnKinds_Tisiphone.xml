@@ -107,7 +107,7 @@
 		<apparelAllowHeadgearChance>0.8</apparelAllowHeadgearChance>
 	</PawnKindDef>
 
-	<PawnKindDef ParentName="JI_ElitePawn">
+	<PawnKindDef ParentName="TE_ElitePawn">
 		<defName>TE_Elite</defName>
 		<label>eumenide</label>
 		<labelPlural>eumenides</labelPlural>

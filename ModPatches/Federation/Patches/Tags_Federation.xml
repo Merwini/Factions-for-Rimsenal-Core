@@ -1,0 +1,30 @@
+<Patch>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[@Name="BaseADOriginalGun"]</xpath>
+        <value>
+            <tradeTags>
+                <li>Fed_Weapon</li>
+            </tradeTags>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[
+            defName="FedSuit" or
+            defName="Apparel_Judicator" or
+            defName="Apparel_JudicatorH" or
+            defName="Apparel_MarksmanGear" or
+            defName="Apparel_MarksmanGearH" or
+            defName="Apparel_UGCuirass" or
+            defName="Apparel_UGHelmet" or
+            defName="Apparel_UGCloak"
+            ]</xpath>
+        <value>
+            <tradeTags>
+                <li>Fed_Armor</li>
+            </tradeTags>
+        </value>
+    </Operation>
+
+</Patch>

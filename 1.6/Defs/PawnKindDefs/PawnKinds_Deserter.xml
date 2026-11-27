@@ -44,7 +44,7 @@
 		<itemQuality Inherit="False" >Poor</itemQuality>
 		<combatPower>45</combatPower>
 		<weaponTags>
-			<li>CD_KineticPistol</li>
+			<li>TE_KineticPistol</li>
 			<li>GD_AutoPistol</li>
 			<li>JI_Pistol</li>
 			<li>YP_ShardPistols</li>
@@ -83,7 +83,7 @@
 			<li>Apparel_CloseCombatHelmet</li>
 		</apparelRequired>
 		<weaponTags>
-			<li>CD_Eris</li>
+			<li>TE_Eris</li>
 			<li>YP_Knife</li>
 			<li>JI_Melee</li>
 			<li>GD_Knife</li>
