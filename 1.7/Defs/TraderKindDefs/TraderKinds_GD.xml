@@ -43,6 +43,7 @@
 					<li>Kibble</li>
 					<li>Pemmican</li>
 				</thingDefs>
+				<countRange>200~400</countRange>
 			</li>
 			
 			<li Class="StockGenerator_SingleDef">

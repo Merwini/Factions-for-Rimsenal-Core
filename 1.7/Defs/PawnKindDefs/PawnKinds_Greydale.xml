@@ -241,7 +241,7 @@
 			<min>1900</min>
 			<max>1900</max>
 		</weaponMoney>
-		<skills>
+		<skills Inherit="False">
 		  <li>
 			<skill>Shooting</skill>
 			<range>9~12</range>
@@ -406,7 +406,7 @@
 			<li>Apparel_NomadArmor</li>
 			<li>Apparel_NomadH</li>
 		</apparelRequired>
-		<skills>
+		<skills Inherit="False">
 		  <li>
 			<skill>Shooting</skill>
 			<range>13~18</range>

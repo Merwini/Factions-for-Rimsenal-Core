@@ -21,6 +21,7 @@
 		<defaultFactionType>Jotun_Interstellar</defaultFactionType>
 		<apparelTags>
 			<li>CO_Carbonsuit</li>
+			<li>JI_ArmorE</li>
 		</apparelTags>
 		<skills>
 		  <li>

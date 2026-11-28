@@ -25,6 +25,7 @@
 		<match Class="PatchOperationAdd">
 			<xpath>Defs/ThingDef[defName="GD_Amarok"]/tradeTags</xpath>
 			<value>
+				<li>RS_Weapon</li>
 				<li>GD_Weapon</li>
 			</value>
 		</match>
@@ -32,6 +33,7 @@
 			<xpath>Defs/ThingDef[defName="GD_Amarok"]</xpath>
 			<value>
 				<tradeTags>
+					<li>RS_Weapon</li>
 					<li>GD_Weapon</li>
 				</tradeTags>
 			</value>
